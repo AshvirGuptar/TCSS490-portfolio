@@ -109,3 +109,8 @@ This document records the prompt engineering and development workflow utilized t
 
 | **2026-12-03 4:00PM** | Demo/Prep | Prepared the tour for our presentation: cut it from 8 steps to 6 (about 3 minutes) by removing steps that repeated Quick report, since our time to present is short. Added presenter controls that stay in the same place on every step: Restart, Back, Next and End, clickable step dots to jump around, and arrow keys and Esc. The tour card is now see-through so it doesn't hide the page.|
 
+
+| **2026-12-07 3:00PM** | Testing | Did a final bug scan of the app before wrapping up the project. A second AI agent independently reviewed the newest features (the guided tour, Quick report, Quick optimize and page import) while I ran a browser sweep of all 17 pages. The sweep covered a signed-out visitor, an admin, a member and a read-only client, on desktop and phone sizes. The sweep came back clean, with no errors or layout problems, but the code review found 7 real bugs, which I confirmed one by one before fixing anything.|
+
+| **2026-12-07 4:00PM** | Bug Fixes | Checked each fix in the browser against a fake AI server that counts calls, added 2 new unit tests (283 total), and opened PR #29. Also planned a smoother demo: animated score changes and tour transitions instead of changing colors, since the colors carry meaning.|
+
